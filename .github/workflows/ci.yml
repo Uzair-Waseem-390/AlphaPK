@@ -80,7 +80,8 @@ jobs:
         run: python manage.py collectstatic --noinput
 
       - name: Run tests
-        run: python manage.py test --noinput --parallel
+        # Serial on purpose: readable logs, and no cross-test interference.
+        run: python manage.py test --noinput --verbosity 1
 
   frontend:
     name: Frontend build (React + Vite)
