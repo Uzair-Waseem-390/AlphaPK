@@ -1,5 +1,7 @@
 # AlphaPK — ERP for Inventory, Billing and Accounting
 
+[![CI](https://github.com/Uzair-Waseem-390/AlphaPK/actions/workflows/ci.yml/badge.svg)](https://github.com/Uzair-Waseem-390/AlphaPK/actions/workflows/ci.yml)
+
 AlphaPK is a full-stack ERP built for a trading business. It covers purchasing, inventory with FIFO costing, billing, payments, a double-entry style ledger, taxes, cash and investor management, profit reporting and financial statements. It replaces manual ledger and tax calculation with automated, auditable workflows.
 
 **Stack:** Django 6 · Django REST Framework · PostgreSQL · JWT (SimpleJWT) · WeasyPrint · React 19 (Vite) · Tailwind CSS 4 · TanStack Query · Recharts · Expo (mobile client)
